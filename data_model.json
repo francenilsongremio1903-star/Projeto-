@@ -1,0 +1,19 @@
+{
+  "users": {
+    "user_id": {
+      "name": "João Silva",
+      "email": "joao@example.com",
+      "is_pro": false,
+      "metrics": {
+        "followers": 500,
+        "engagement": 7.5,
+        "posts_count": 50,
+        "personal_style": "gótico",
+        "last_post_time": "2023-10-01T12:00:00Z"
+      }
+    }
+  },
+  "trends": {
+    "current": ["dance_pop", "memes", "viral_challenges"]
+  }
+}
